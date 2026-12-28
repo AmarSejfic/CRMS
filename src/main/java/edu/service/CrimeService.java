@@ -50,8 +50,8 @@ public class CrimeService {
                 Updates.set("location", c.getLocation()),
                 Updates.set("date", c.getDate()),
                 Updates.set("status", c.getStatus()),
-                Updates.set("XCoordinate", c.getXCoordinate()),
-                Updates.set("YCoordinate", c.getYCoordinate())
+                Updates.set("xCoordinate", c.getXCoordinate()),
+                Updates.set("yCoordinate", c.getYCoordinate())
         );
         repository.update(id, updates);
         return true;
